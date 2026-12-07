@@ -90,7 +90,7 @@ def choose(bm,bk,wm,wk,s,nc,legal):
  cand.sort(key=K)
  if len(cand)==1:return[nm(cand[0][0])]
  n=(bm|bk|wm|wk).bit_count()
- N[1]=8000+(24-n)*800
+ N[1]=8000+(24-n)*1600
  N[0]=0;TT.clear()
  for d in range(1,13):
   try:
